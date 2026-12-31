@@ -2,6 +2,22 @@
 
 This project explores a portfolio of 38,576 loans using PostgreSQL, Supabase and Power BI. The report follows originations over time, compares historical credit outcomes and highlights where funded principal is concentrated.
 
+## Dashboard Preview
+
+<table align="center">
+  <tr>
+    <td width="33%">
+      <img width="100%" alt="Portfolio Overview" src="https://github.com/user-attachments/assets/6100bedb-29f5-4f4f-a119-2bf79a3841cf" />
+    </td>
+    <td width="33%">
+      <img width="100%" alt="Credit Risk Analysis" src="https://github.com/user-attachments/assets/37a79c46-1ab7-4e0a-8016-be4c22c89a2a" />
+    </td>
+    <td width="33%">
+      <img width="100%" alt="Portfolio Segments" src="https://github.com/user-attachments/assets/bade6bc9-57bb-439e-b1f0-0d4c7c2a8343" />
+    </td>
+  </tr>
+</table>
+
 ## Business questions
 
 - How does funded principal vary over time, by state, purpose and credit grade?
